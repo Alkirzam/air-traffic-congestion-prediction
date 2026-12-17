@@ -1,0 +1,35 @@
+# Local settings and data
+.env*
+.streamlit/
+*secrets*
+*credentials*
+*.pem
+*.key
+*.pfx
+*.db*
+*.sqlite*
+*.sql
+uploads/
+data/
+data_*/
+models/
+*.csv
+*.joblib
+*.pkl
+*.zip
+*.pdf
+*.docx
+# Environments and builds
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+node_modules/
+dist/
+build/
+*.class
+*.jar
+.vscode/
+.idea/
